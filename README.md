@@ -24,15 +24,15 @@ Also on the shelf: [PixelShrink](https://github.com/KamalSDhami/PixelShrink), a 
 ## Activity
 
 <!-- ACTIVITY:START -->
-<a href="https://github.com/KamalSDhami?tab=repositories&sort=pushed"><img src="assets/activity.svg" width="100%" alt="2597 contributions in the last year. Recently pushed: dotfiles, lagsmith, kamaldhami (private), restro (private), prepology (private), Link-UP (private)." /></a>
+<a href="https://github.com/KamalSDhami?tab=repositories&sort=pushed"><img src="assets/activity.svg" width="100%" alt="2597 contributions in the last year. Recently pushed: lagsmith, dotfiles, kamaldhami (private), restro (private), prepology (private), Link-UP (private)." /></a>
 
-<sub>Recently pushed: [dotfiles](https://github.com/KamalSDhami/dotfiles) · [lagsmith](https://github.com/KamalSDhami/lagsmith) · kamaldhami (private) · restro (private) · prepology (private) · Link-UP (private). Redrawn every six hours by a GitHub Action.</sub>
+<sub>Recently pushed: [lagsmith](https://github.com/KamalSDhami/lagsmith) · [dotfiles](https://github.com/KamalSDhami/dotfiles) · kamaldhami (private) · restro (private) · prepology (private) · Link-UP (private). Redrawn every six hours by a GitHub Action.</sub>
 <!-- ACTIVITY:END -->
 
 ## Outside my own repos
 
 <!-- CONTRIB:START -->
-- [doop-design/doop](https://github.com/doop-design/doop) The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together, live. MCP built in. <sub>★ 3069</sub>
+- [doop-design/doop](https://github.com/doop-design/doop) The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together, live. MCP built in. <sub>★ 3075</sub>
 - **hemalbadola/baton** <sub>private</sub><br>Runs one LLM across several laptops on the same Wi-Fi, each holding a few layers and passing activations along like a relay baton. On PyPI as [baton-cluster](https://pypi.org/project/baton-cluster/).<br>I'm the second-largest contributor: int8 and int4 quantized weights in the decoder, recovery when a laptop drops out of the ring, per-hop network timing for the planner, and the Windows installer and PyPI release pipeline.
 <!-- CONTRIB:END -->
 
